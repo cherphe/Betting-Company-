@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d13">
+<title>FOLDAIC — Sports Centre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a class="brand" href="#">
+    <svg class="logo" viewBox="0 0 42 42" fill="none">
+      <path d="M8 6H34V13H16V18H30V25H16V36H8V6Z" fill="currentColor"/>
+      <path d="M24 18H34V25H24V18Z" fill="#090d13"/>
+    </svg>
+    <span>FOLDAIC</span>
+  </a>
+  <div class="header-right">
+    <button class="search-btn" id="searchToggle">⌕ <span>Search</span></button>
+    <button class="account-btn">Sign in</button>
+  </div>
+</header>
+
+<div class="search-panel" id="searchPanel">
+  <input id="searchInput" placeholder="Search teams or competitions...">
+</div>
+
+<nav class="sports-nav">
+  <button class="sport active" data-sport="all">◈ All sports</button>
+  <button class="sport" data-sport="football">⚽ Football</button>
+  <button class="sport" data-sport="basketball">🏀 Basketball</button>
+  <button class="sport" data-sport="tennis">🎾 Tennis</button>
+</nav>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="side-heading">DISCOVER</div>
+    <a class="side-link selected" href="#">◈ Overview</a>
+    <a class="side-link" href="#matches">◷ Matches</a>
+    <a class="side-link" href="#competitions">▤ Competitions</a>
+    <a class="side-link" href="#news">▣ Sports news</a>
+
+    <div class="side-heading space">YOUR SPORTS</div>
+    <a class="side-link" href="#matches">⚽ Football</a>
+    <a class="side-link" href="#matches">🏀 Basketball</a>
+    <a class="side-link" href="#matches">🎾 Tennis</a>
+
+    <div class="sidebar-promo">
+      <div class="promo-mark">F+</div>
+      <strong>FOLDAIC PLUS</strong>
+      <p>Experience more of the game.</p>
+      <a href="#plus">Explore membership →</a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section class="welcome">
+      <div>
+        <div class="overline">YOUR SPORTS DESTINATION</div>
+        <h1>Every game.<br><span>Every moment.</span></h1>
+        <p>Everything happening in the world of sports, in one place.</p>
+      </div>
+      <div class="welcome-art">
+        <div class="art-circle"></div>
+        <div class="art-inner">F</div>
+        <span>FOLDAIC SPORTS</span>
+      </div>
+    </section>
+
+    <section class="match-section" id="matches">
+      <div class="section-top">
+        <div>
+          <div class="section-title">Match centre</div>
+          <div class="section-subtitle">Follow the action across sports.</div>
+        </div>
+        <span class="demo-label">FRONTEND DEMO</span>
+      </div>
+
+      <div class="match-tabs">
+        <button class="tab active" data-tab="all">All</button>
+        <button class="tab" data-tab="live">● Live</button>
+        <button class="tab" data-tab="upcoming">Upcoming</button>
+        <button class="tab" data-tab="finished">Results</button>
+      </div>
+
+      <div class="date-strip">
+        <button id="previousDay">‹</button>
+        <span id="dateLabel">TODAY</span>
+        <button id="nextDay">›</button>
+      </div>
+
+      <div id="matchList"></div>
+      <div class="empty-state" id="emptyState" hidden>No matches in this category.</div>
+    </section>
+
+    <section class="competition-section" id="competitions">
+      <div class="section-top">
+        <div>
+          <div class="section-title">Popular competitions</div>
+          <div class="section-subtitle">Explore the biggest sporting stages.</div>
+        </div>
+        <span class="subtle-link">EXPLORE ALL →</span>
+      </div>
+      <div class="competition-grid">
+        <div class="competition"><span>🏆</span><div><b>Premier League</b><small>England · Football</small></div><span class="arrow">↗</span></div>
+        <div class="competition"><span>🏆</span><div><b>La Liga</b><small>Spain · Football</small></div><span class="arrow">↗</span></div>
+        <div class="competition"><span>🏆</span><div><b>Champions League</b><small>Europe · Football</small></div><span class="arrow">↗</span></div>
+        <div class="competition"><span>🏀</span><div><b>NBA</b><small>USA · Basketball</small></div><span class="arrow">↗</span></div>
+      </div>
+    </section>
+
+    <section class="news-section" id="news">
+      <div class="section-top">
+        <div>
+          <div class="section-title">Sports desk</div>
+          <div class="section-subtitle">A space for sports stories and updates.</div>
+        </div>
+      </div>
+      <div class="news-placeholder">
+        <div class="news-symbol">F.</div>
+        <div><b>More than the score.</b><p>News, analysis and the stories behind the game.</p></div>
+      </div>
+    </section>
+
+    <section class="plus-section" id="plus">
+      <div><span class="plus-tag">FOLDAIC MEMBERSHIP</span><h2>Go beyond<br>the ordinary.</h2><p>Discover the FOLDAIC Plus experience.</p></div>
+      <div class="plus-mark">F<span>+</span></div>
+    </section>
+
+    <footer>
+      <div class="brand footer-brand"><span>FOLDAIC.</span></div>
+      <p>Independent thinking. A different perspective on sports.</p>
+      <small>© 2026 FOLDAIC. FRONTEND DEMONSTRATION.</small>
+    </footer>
+  </main>
+</div>
+
+<nav class="mobile-nav">
+  <a class="mobile-active" href="#">⌂<small>Home</small></a>
+  <a href="#matches">◷<small>Matches</small></a>
+  <a href="#competitions">▤<small>Sports</small></a>
+  <a href="#news">▣<small>News</small></a>
+  <a href="#plus">✦<small>Plus</small></a>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
